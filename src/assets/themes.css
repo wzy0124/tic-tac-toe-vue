@@ -1,0 +1,47 @@
+/* 全局CSS变量定义 */
+:root {
+  /* 经典蓝色主题 (默认) */
+  --bg-color: #f5f7fa;
+  --board-bg: #34495e;
+  --cell-bg: white;
+  --x-color: #e74c3c;
+  --o-color: #2ecc71;
+  --text-color: #2c3e50;
+}
+
+/* 深色主题 */
+.theme-dark {
+  --bg-color: #1a1a2e;
+  --board-bg: #16213e;
+  --cell-bg: #0f3460;
+  --x-color: #e94560;
+  --o-color: #64dfdf;
+  --text-color: #eeeeee;
+}
+
+/* 自然绿色主题 */
+.theme-nature {
+  --bg-color: #f1f8e9;
+  --board-bg: #33691e;
+  --cell-bg: #dcedc8;
+  --x-color: #d32f2f;
+  --o-color: #388e3c;
+  --text-color: #1b5e20;
+}
+
+/* 温暖橙色主题 */
+.theme-warm {
+  --bg-color: #fff3e0;
+  --board-bg: #e65100;
+  --cell-bg: #ffe0b2;
+  --x-color: #c2185b;
+  --o-color: #f57c00;
+  --text-color: #bf360c;
+}
+
+/* 应用主题到全局 */
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
